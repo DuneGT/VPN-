@@ -205,3 +205,13 @@ pemsrv.com
 ibm.com
 broadcom.com
 support.broadcom.com
+login.broadcom.com
+knowledge.broadcom.com
+dl.broadcom.com
+downloads.broadcom.com
+vmware.com
+vmware.net
+vsanhealth.vmware.com
+packages.broadcom.com
+eapi.broadcom.com
+downloads2.broadcom.com
