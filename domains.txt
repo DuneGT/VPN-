@@ -203,3 +203,5 @@ red-cdn.com
 tjk-njk.com
 pemsrv.com
 ibm.com
+broadcom.com
+support.broadcom.com
