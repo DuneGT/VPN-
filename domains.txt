@@ -223,3 +223,8 @@ firebaseio.com
 firebaseapp.com
 unity3d.com
 googleapis.com
+pazucloud.com
+api.pazucloud.com
+mzstorekit.itunes.apple.com
+inappcheck.itunes.apple.com
+pd.itunes.apple.com
